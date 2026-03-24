@@ -70,3 +70,6 @@ build/
 
 # misc
 *.log
+
+# wallet
+Wallet_EspinaBifida
